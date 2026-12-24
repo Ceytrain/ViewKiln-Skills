@@ -1,0 +1,4 @@
+interface:
+  display_name: "ViewKiln Skills"
+  short_description: "按任务选择 CLI、Runtime、应用开发、调试与性能优化指南"
+  default_prompt: "请用 $viewkiln-skills 判断当前 ViewKiln 任务的入口，按需读取指南并验证结果。"
